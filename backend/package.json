@@ -4,8 +4,8 @@
   "description": "Backend for landing page + admin (projects, clients, contacts, subscribers)",
   "main": "server.js",
   "scripts": {
-    "start": "node api.js && node server.js",
-    "dev": "node api.js && nodemon server.js"
+    "start": "node init && node server.js",
+    "dev": "node init && nodemon server.js"
   },
   "keywords": [],
   "author": "",
